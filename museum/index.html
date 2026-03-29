@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    ========================================================================
+    Epochs — Interactive Computing History Museum
+    ========================================================================
+    A WebGPU-powered timeline journey through the evolution of personal
+    computing, from 1970s TI calculators through fantasy consoles to
+    modern GPU shader art. Each era features playable retro applications
+    with educational source code.
+
+    Architecture:
+      - No frameworks, no build tools — vanilla HTML/CSS/JS + ES modules
+      - WebGPU for shader backgrounds and transitions (graceful degradation)
+      - Horizontal scroll-snap for timeline navigation
+      - Each era section is a full-viewport room with themed styling
+
+    File structure:
+      index.html         — This file (DOM structure)
+      style.css          — Themed styles, responsive layout
+      src/main.js        — App bootstrap and orchestration
+      src/timeline.js    — Scroll-based timeline navigation
+      src/transitions.js — WebGPU shader transition pipeline
+      src/code-panels.js — Slide-out source code viewer
+      src/shaders/*.wgsl — GPU shaders (CRT, fractal, particles, geometry)
+    ========================================================================
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Epochs — An interactive museum showcasing the evolution of personal computing through playable retro applications and GPU shader art.">
+    <meta name="theme-color" content="#0a0a1a">
+
+    <title>Epochs — Interactive Computing History Museum</title>
+
+    <!-- Stylesheet — era themes, layout, components -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Preconnect to nothing — we're fully self-contained, no external deps -->
+</head>
+<body data-era="dawn">
+
+    <!-- ================================================================
+         WebGPU Background Canvas
+         ================================================================
+         This full-viewport canvas sits behind all content. The GPU renders
+         era-specific shader effects here (CRT scanlines, fractals, etc.).
+         If WebGPU is unavailable, this canvas is hidden via CSS and the
+         sections use gradient backgrounds instead.
+    -->
+    <canvas id="gpu-canvas" aria-hidden="true"></canvas>
+
+    <!-- ================================================================
+         Main Timeline Container
+         ================================================================
+         Horizontal scroll-snap container holding all 4 era sections.
+         Each section is exactly 100vw wide and 100vh tall. Scroll-snap
+         locks the view to one section at a time, like flipping pages.
+
+         On mobile or without WebGPU, this switches to vertical scrolling.
+    -->
+    <main class="museum-timeline" role="main" aria-label="Computing history timeline">
+
+        <!-- ============================================================
+             ERA 1: THE DAWN — TI Calculator (1975-1985)
+             ============================================================
+             The era of green phosphor screens and 96x64 pixel displays.
+             TI-BASIC programming on graphing calculators — pure math,
+             no sprites, no sound. Every pixel was earned through code.
+        -->
+        <section class="era-section" data-era="dawn" aria-label="The Dawn era, 1975 to 1985">
+            <div class="era-header">
+                <div class="era-number">Era I &mdash; 1975&ndash;1985</div>
+                <h1 class="era-title">The Dawn</h1>
+                <p class="era-subtitle">TI Graphing Calculator &bull; 96&times;64 pixels &bull; Monochrome</p>
+                <p class="era-description">
+                    Before home computers were common, millions of students got their first
+                    taste of programming on TI graphing calculators. With 96&times;64 monochrome
+                    pixels and TI-BASIC, every program was an exercise in creative constraint.
+                    These apps explore symmetric art using nothing but math and pixel plotting.
+                </p>
+            </div>
+
+            <div class="app-grid">
+                <!-- App Card: Fractal Explorer -->
+                <div class="app-card" data-app="fractal-explorer">
+                    <h2 class="app-card-title">Fractal Explorer</h2>
+                    <p class="app-card-desc">
+                        Navigate the Mandelbrot set on a graphing screen. Arrow keys pan,
+                        +/- zoom. Exploits bilateral symmetry — computes only the top half
+                        and mirrors it, cutting render time in half.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="fractal-explorer" data-name="Fractal Explorer">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="fractal-explorer">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Mirror Serpent -->
+                <div class="app-card" data-app="mirror-serpent">
+                    <h2 class="app-card-title">Mirror Serpent</h2>
+                    <p class="app-card-desc">
+                        A snake game with a twist: your mirror twin moves in perfect
+                        horizontal reflection. Both snakes must survive. Strategy emerges
+                        from thinking about two snakes simultaneously.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="mirror-serpent" data-name="Mirror Serpent">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="mirror-serpent">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Symmetric Spirograph -->
+                <div class="app-card" data-app="symmetric-spirograph">
+                    <h2 class="app-card-title">Symmetric Spirograph</h2>
+                    <p class="app-card-desc">
+                        Parametric spirograph engine. Adjust gear ratios to explore N-fold
+                        rotational symmetry. The ratio 3:1 creates 3-fold curves,
+                        5:2 creates 5-fold — just like a real Spirograph toy.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="symmetric-spirograph" data-name="Symmetric Spirograph">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="symmetric-spirograph">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             ERA 2: GOLDEN AGE — PICO-8 (1985-1995)
+             ============================================================
+             The fantasy console era — 128x128 pixels, 16 colors, Lua.
+             PICO-8 captures the spirit of 8-bit gaming with modern
+             accessibility. Tight constraints breed creative solutions.
+        -->
+        <section class="era-section" data-era="golden" aria-label="Golden Age era, 1985 to 1995">
+            <div class="era-header">
+                <div class="era-number">Era II &mdash; 1985&ndash;1995</div>
+                <h1 class="era-title">Golden Age</h1>
+                <p class="era-subtitle">PICO-8 Fantasy Console &bull; 128&times;128 pixels &bull; 16 Colors</p>
+                <p class="era-description">
+                    The 8-bit era redefined what games could be. PICO-8 channels that
+                    creative energy: 128&times;128 pixels, 16 colors, Lua scripting, and a
+                    culture of sharing tiny, complete experiences. These apps push the
+                    platform's symmetric art capabilities to their limits.
+                </p>
+            </div>
+
+            <div class="app-grid">
+                <!-- App Card: Crystal Symmetry Engine -->
+                <div class="app-card" data-app="crystal-symmetry">
+                    <h2 class="app-card-title">Crystal Symmetry Engine</h2>
+                    <p class="app-card-desc">
+                        Interactive crystal growth with N-fold rotational symmetry.
+                        Branches extend outward like snowflakes. Adjust fold count
+                        from 3 to 12 — each crystal unique but perfectly symmetric.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="crystal-symmetry" data-name="Crystal Symmetry Engine">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="crystal-symmetry">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Reflecta -->
+                <div class="app-card" data-app="reflecta">
+                    <h2 class="app-card-title">Reflecta</h2>
+                    <p class="app-card-desc">
+                        A puzzle game where you complete symmetric patterns. Place missing
+                        blocks to form the mirror image. 20 levels progress through
+                        horizontal reflection, rotation, and glide reflection.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="reflecta" data-name="Reflecta">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="reflecta">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Plasma Vortex -->
+                <div class="app-card" data-app="plasma-vortex">
+                    <h2 class="app-card-title">Plasma Vortex</h2>
+                    <p class="app-card-desc">
+                        A mesmerizing demoscene plasma effect with concentric tunnel rings.
+                        Colors cycle through the full PICO-8 palette. No interaction needed —
+                        pure visual meditation through trigonometry.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="plasma-vortex" data-name="Plasma Vortex">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="plasma-vortex">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             ERA 3: RENAISSANCE — TIC-80 (1995-2005)
+             ============================================================
+             A step up in resolution and capability. TIC-80 offers
+             240x136 pixels, Sweetie-16 palette, and more sprite room.
+             The wider screen enables more complex game layouts.
+        -->
+        <section class="era-section" data-era="renaissance" aria-label="Renaissance era, 1995 to 2005">
+            <div class="era-header">
+                <div class="era-number">Era III &mdash; 1995&ndash;2005</div>
+                <h1 class="era-title">Renaissance</h1>
+                <p class="era-subtitle">TIC-80 Fantasy Console &bull; 240&times;136 pixels &bull; Sweetie-16 Palette</p>
+                <p class="era-description">
+                    As display technology advanced, so did creative possibility. TIC-80
+                    offers a wider canvas (240&times;136), richer palette, and waveform sound
+                    editing. These apps explore tessellation, card game mechanics, and
+                    audio visualization — all through the lens of symmetry.
+                </p>
+            </div>
+
+            <div class="app-grid">
+                <!-- App Card: Symmetra Cards -->
+                <div class="app-card" data-app="symmetra-cards">
+                    <h2 class="app-card-title">Symmetra Cards</h2>
+                    <p class="app-card-desc">
+                        A Balatro-inspired card game where symmetric arrangements score
+                        bonus multipliers. Poker hands meet visual symmetry — a palindrome
+                        hand pattern doubles your points.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="symmetra-cards" data-name="Symmetra Cards">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="symmetra-cards">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Tessellation Lab -->
+                <div class="app-card" data-app="tessellation-lab">
+                    <h2 class="app-card-title">Tessellation Lab</h2>
+                    <p class="app-card-desc">
+                        Explore 4 tiling types: hexagonal honeycombs, Penrose aperiodic
+                        tiles, Islamic star patterns, and Escher-style translations. Pan
+                        the infinite plane and toggle wireframe/filled views.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="tessellation-lab" data-name="Tessellation Lab">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="tessellation-lab">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Waveform Mirror -->
+                <div class="app-card" data-app="waveform-mirror">
+                    <h2 class="app-card-title">Waveform Mirror</h2>
+                    <p class="app-card-desc">
+                        A chiptune music visualizer with double-axis mirror symmetry.
+                        Waveforms reflect vertically, stereo channels mirror horizontally.
+                        Frequency spectrum bars grow symmetrically from center.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="waveform-mirror" data-name="Waveform Mirror">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="waveform-mirror">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             ERA 4: THE FRONTIER — WebGPU (2025+)
+             ============================================================
+             The bleeding edge: GPU compute shaders running in the browser.
+             Millions of parallel computations per frame. Real-time fractals,
+             particle systems, and animated geometry — all in WGSL.
+             This era IS the museum itself.
+        -->
+        <section class="era-section" data-era="frontier" aria-label="The Frontier era, 2025 and beyond">
+            <div class="era-header">
+                <div class="era-number">Era IV &mdash; 2025+</div>
+                <h1 class="era-title">The Frontier</h1>
+                <p class="era-subtitle">WebGPU &bull; WGSL Shaders &bull; Unlimited Resolution &bull; Massively Parallel</p>
+                <p class="era-description">
+                    WebGPU brings native GPU access to the browser for the first time.
+                    These shader demos run entirely on your graphics card — each pixel
+                    computed independently, millions in parallel. The museum itself is
+                    the exhibit: the page you're viewing IS the art.
+                </p>
+            </div>
+
+            <div class="app-grid">
+                <!-- App Card: Fractal Zoom (with live shader canvas) -->
+                <div class="app-card" data-app="fractal-zoom" data-shader="fractal">
+                    <canvas class="shader-canvas" data-shader="fractal" width="400" height="250"></canvas>
+                    <h2 class="app-card-title">Fractal Zoom</h2>
+                    <p class="app-card-desc">
+                        Infinite Mandelbrot zoom at 60fps. The GPU computes 300 iterations
+                        per pixel, every pixel in parallel. Auto-zooms into the Seahorse
+                        Valley, revealing infinite self-similar detail.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="fractal-zoom" data-name="Fractal Zoom">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="fractal-zoom">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Particle Symmetry (with live shader canvas) -->
+                <div class="app-card" data-app="particle-symmetry" data-shader="particles">
+                    <canvas class="shader-canvas" data-shader="particles" width="400" height="250"></canvas>
+                    <h2 class="app-card-title">Particle Symmetry</h2>
+                    <p class="app-card-desc">
+                        GPU compute shader updates 100K+ particles forming N-fold
+                        rotational patterns. Symmetry order oscillates between 4, 6,
+                        and 8-fold — snowflakes, stars, and kaleidoscopes.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="particle-symmetry" data-name="Particle Symmetry">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="particle-symmetry">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- App Card: Geometric Pulse (with live shader canvas) -->
+                <div class="app-card" data-app="geometric-pulse" data-shader="geometry">
+                    <canvas class="shader-canvas" data-shader="geometry" width="400" height="250"></canvas>
+                    <h2 class="app-card-title">Geometric Pulse</h2>
+                    <p class="app-card-desc">
+                        Nested rotating polygons rendered with signed distance functions.
+                        Sides morph from triangle to octagon. Each layer rotates at
+                        a different speed, creating a spiraling tunnel with bloom glow.
+                    </p>
+                    <div class="app-card-actions">
+                        <button class="btn btn-launch" data-action="launch" data-app="geometric-pulse" data-name="Geometric Pulse">
+                            Launch
+                        </button>
+                        <button class="btn btn-code" data-action="view-code" data-app="geometric-pulse">
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================================================================
+         Scroll Hint — Disappears after first scroll
+         ================================================================
+    -->
+    <div class="scroll-hint" aria-hidden="true">
+        SCROLL TO EXPLORE
+    </div>
+
+    <!-- ================================================================
+         Launch Modal — Overlay for running apps (Phase 2 embed target)
+         ================================================================
+         When a "Launch" button is clicked, this modal opens with a
+         placeholder. Phase 2 will load actual PICO-8/TIC-80/TI embeds
+         into the .modal-embed container.
+    -->
+    <div class="modal-overlay" role="dialog" aria-label="App launcher" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeLaunchModal()" aria-label="Close">&times;</button>
+            <h2 class="modal-title">App Name</h2>
+            <div class="modal-embed">
+                [ App embed will be loaded here in Phase 2 ]
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================
+         JavaScript Modules
+         ================================================================
+         Using native ES modules (type="module") — no bundler needed.
+         The browser handles module loading, dependency resolution, and
+         deferred execution automatically.
+
+         main.js is the entry point that imports all other modules.
+    -->
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

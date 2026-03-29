@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128">
+  <!-- TI Calculator LCD Frame -->
+  <defs>
+    <filter id="lcd-blur">
+      <feGaussianBlur stdDeviation="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Calculator body / bezel -->
+  <rect x="0" y="0" width="192" height="128" rx="6" ry="6" fill="#2a2a2a"/>
+  <rect x="4" y="4" width="184" height="120" rx="4" ry="4" fill="#3a3a3a"/>
+
+  <!-- LCD screen background (classic green) -->
+  <rect x="8" y="8" width="176" height="112" rx="2" ry="2" fill="#b8c8a0"/>
+
+  <!-- Scanline overlay for LCD feel -->
+  <g opacity="0.06">
+    <line x1="8" y1="10" x2="184" y2="10" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="12" x2="184" y2="12" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="14" x2="184" y2="14" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="16" x2="184" y2="16" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="18" x2="184" y2="18" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="20" x2="184" y2="20" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="22" x2="184" y2="22" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="24" x2="184" y2="24" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="26" x2="184" y2="26" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="28" x2="184" y2="28" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="30" x2="184" y2="30" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="32" x2="184" y2="32" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="34" x2="184" y2="34" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="36" x2="184" y2="36" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="38" x2="184" y2="38" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="40" x2="184" y2="40" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="42" x2="184" y2="42" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="44" x2="184" y2="44" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="46" x2="184" y2="46" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="48" x2="184" y2="48" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="50" x2="184" y2="50" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="52" x2="184" y2="52" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="54" x2="184" y2="54" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="56" x2="184" y2="56" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="58" x2="184" y2="58" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="60" x2="184" y2="60" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="62" x2="184" y2="62" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="64" x2="184" y2="64" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="66" x2="184" y2="66" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="68" x2="184" y2="68" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="70" x2="184" y2="70" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="72" x2="184" y2="72" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="74" x2="184" y2="74" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="76" x2="184" y2="76" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="78" x2="184" y2="78" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="80" x2="184" y2="80" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="82" x2="184" y2="82" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="84" x2="184" y2="84" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="86" x2="184" y2="86" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="88" x2="184" y2="88" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="90" x2="184" y2="90" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="92" x2="184" y2="92" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="94" x2="184" y2="94" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="96" x2="184" y2="96" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="98" x2="184" y2="98" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="100" x2="184" y2="100" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="102" x2="184" y2="102" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="104" x2="184" y2="104" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="106" x2="184" y2="106" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="108" x2="184" y2="108" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="110" x2="184" y2="110" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="112" x2="184" y2="112" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="114" x2="184" y2="114" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="116" x2="184" y2="116" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="118" x2="184" y2="118" stroke="#000" stroke-width="0.5"/>
+  </g>
+
+  <!-- ===== SPIROGRAPH CURVE ===== -->
+  <!-- 5-fold symmetric hypotrochoid with R=5, r=3, d=3 -->
+  <!-- This creates a 5-petaled flower/star shape -->
+  <!-- Center of screen: (96, 64) -->
+  <!-- The curve is generated by: -->
+  <!--   x(t) = (5-3)*cos(t) + 3*cos((5-3)*t/3) = 2*cos(t) + 3*cos(2t/3) -->
+  <!--   y(t) = (5-3)*sin(t) + 3*sin((5-3)*t/3) = 2*sin(t) + 3*sin(2t/3) -->
+  <!-- Scale to fit LCD: multiply by ~9 and center at (96, 64) -->
+
+  <!-- The spirograph path, hand-traced for R=5,r=3,d=3 -->
+  <!-- This produces a 5-lobed pattern. The path below approximates it. -->
+  <path d="
+    M 141,64
+    C 140,55 135,47 128,42
+    C 121,37 114,38 110,43
+    C 106,48 105,55 108,60
+    C 100,52 93,44 90,36
+    C 87,28 88,20 94,16
+    C 100,12 108,14 112,20
+    C 116,26 115,34 110,40
+    C 113,31 112,22 106,16
+    C 100,10 94,14 92,20
+    C 90,30 93,40 96,48
+    C 91,42 84,38 77,38
+    C 70,38 64,44 62,52
+    C 60,60 63,68 70,72
+    C 66,64 64,56 66,48
+    C 68,40 74,36 82,38
+    C 84,32 80,24 74,20
+    C 68,16 60,18 56,24
+    C 52,30 52,38 56,46
+    C 52,40 46,36 40,38
+    C 34,40 30,48 32,56
+    C 34,64 40,70 48,70
+    C 42,66 38,60 38,54
+    C 38,48 42,42 48,40
+    C 44,44 40,50 40,56
+    C 40,62 44,68 50,72
+    C 56,76 62,74 66,70
+    C 58,76 54,82 54,88
+    C 54,96 58,102 66,106
+    C 74,110 82,106 86,100
+    C 80,102 74,102 68,98
+    C 62,94 60,88 62,82
+    C 64,76 68,72 74,72
+    C 70,78 68,84 70,90
+    C 72,96 78,100 84,100
+    C 90,100 94,96 96,90
+    C 96,84 94,78 90,74
+    C 96,80 102,86 108,88
+    C 114,90 120,86 124,80
+    C 128,74 126,66 122,60
+    C 126,68 128,76 126,82
+    C 124,88 118,92 112,90
+    C 110,96 116,102 122,104
+    C 128,106 134,102 138,96
+    C 142,90 142,82 138,76
+    C 140,82 140,90 136,96
+    C 132,102 126,102 120,98
+    C 126,94 132,90 136,84
+    C 140,78 141,72 141,64
+    Z"
+    fill="none" stroke="#1a2a1a" stroke-width="1.2" filter="url(#lcd-blur)"/>
+
+  <!-- Inner detail loops of the spirograph -->
+  <path d="
+    M 108,60 C 104,56 100,56 96,58
+    C 92,60 90,64 92,68
+    C 94,72 98,74 102,72
+    C 106,70 108,66 108,60 Z"
+    fill="none" stroke="#1a2a1a" stroke-width="0.8" opacity="0.7"/>
+
+  <!-- Parameter display in top-left corner -->
+  <text x="12" y="16" font-family="monospace" font-size="5" fill="#1a2a1a">R=5</text>
+  <text x="32" y="16" font-family="monospace" font-size="5" fill="#1a2a1a">r=3</text>
+  <text x="52" y="16" font-family="monospace" font-size="5" fill="#1a2a1a">d=3</text>
+
+  <!-- Control hint at bottom -->
+  <text x="12" y="116" font-family="monospace" font-size="4" fill="#5a6a4a">1/2=R 4/5=r 7/8=d</text>
+
+  <!-- Title label at bottom -->
+  <text x="96" y="123" text-anchor="middle" font-family="monospace" font-size="6" fill="#708060" letter-spacing="1">SPIROGRAPH</text>
+</svg>

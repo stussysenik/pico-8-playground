@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- Outer frame: dark background with border -->
+  <rect width="320" height="220" rx="8" fill="#141414"/>
+  <rect x="4" y="4" width="312" height="212" rx="6" fill="#1a1c2c" stroke="#333" stroke-width="1"/>
+
+  <!-- TIC-80 screen area (240x136) -->
+  <g transform="translate(40, 22)">
+    <!-- Background: dark navy -->
+    <rect width="240" height="136" fill="#1a1c2c"/>
+
+    <!-- Dashed crosshairs (symmetry axes) -->
+    <!-- Vertical axis at x=120 -->
+    <line x1="120" y1="0" x2="120" y2="136" stroke="#393457" stroke-width="0.5" stroke-dasharray="3,3"/>
+    <!-- Horizontal axis at y=68 -->
+    <line x1="0" y1="68" x2="240" y2="68" stroke="#393457" stroke-width="0.5" stroke-dasharray="3,3"/>
+
+    <!-- Center diamond -->
+    <polygon points="120,66 118,68 120,70 122,68" fill="#f4f4f4" fill-opacity="0.7"/>
+
+    <!-- Pulsing center circles -->
+    <circle cx="120" cy="68" r="5" fill="none" stroke="#f4f4f4" stroke-width="0.5" opacity="0.6"/>
+    <circle cx="120" cy="68" r="8" fill="none" stroke="#5d275d" stroke-width="0.5" opacity="0.4"/>
+
+    <!-- FREQUENCY SPECTRUM BARS -->
+    <!-- Upper-left quadrant (warm colors, growing up) -->
+    <rect x="110" y="42" width="5" height="26" fill="#e53b44" opacity="0.8"/>
+    <rect x="103" y="48" width="5" height="20" fill="#f77622" opacity="0.8"/>
+    <rect x="96"  y="44" width="5" height="24" fill="#f9a31b" opacity="0.8"/>
+    <rect x="89"  y="52" width="5" height="16" fill="#e53b44" opacity="0.8"/>
+    <rect x="82"  y="56" width="5" height="12" fill="#f77622" opacity="0.8"/>
+    <rect x="75"  y="50" width="5" height="18" fill="#f9a31b" opacity="0.8"/>
+    <rect x="68"  y="58" width="5" height="10" fill="#e53b44" opacity="0.8"/>
+    <rect x="61"  y="54" width="5" height="14" fill="#f77622" opacity="0.8"/>
+
+    <!-- Upper-right quadrant (cool colors, growing up) -->
+    <rect x="125" y="42" width="5" height="26" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="132" y="48" width="5" height="20" fill="#41a6f6" opacity="0.8"/>
+    <rect x="139" y="44" width="5" height="24" fill="#73eff7" opacity="0.8"/>
+    <rect x="146" y="52" width="5" height="16" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="153" y="56" width="5" height="12" fill="#41a6f6" opacity="0.8"/>
+    <rect x="160" y="50" width="5" height="18" fill="#73eff7" opacity="0.8"/>
+    <rect x="167" y="58" width="5" height="10" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="174" y="54" width="5" height="14" fill="#41a6f6" opacity="0.8"/>
+
+    <!-- Lower-left quadrant (warm, growing down - mirror) -->
+    <rect x="110" y="68" width="5" height="26" fill="#e53b44" opacity="0.8"/>
+    <rect x="103" y="68" width="5" height="20" fill="#f77622" opacity="0.8"/>
+    <rect x="96"  y="68" width="5" height="24" fill="#f9a31b" opacity="0.8"/>
+    <rect x="89"  y="68" width="5" height="16" fill="#e53b44" opacity="0.8"/>
+    <rect x="82"  y="68" width="5" height="12" fill="#f77622" opacity="0.8"/>
+    <rect x="75"  y="68" width="5" height="18" fill="#f9a31b" opacity="0.8"/>
+    <rect x="68"  y="68" width="5" height="10" fill="#e53b44" opacity="0.8"/>
+    <rect x="61"  y="68" width="5" height="14" fill="#f77622" opacity="0.8"/>
+
+    <!-- Lower-right quadrant (cool, growing down - mirror) -->
+    <rect x="125" y="68" width="5" height="26" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="132" y="68" width="5" height="20" fill="#41a6f6" opacity="0.8"/>
+    <rect x="139" y="68" width="5" height="24" fill="#73eff7" opacity="0.8"/>
+    <rect x="146" y="68" width="5" height="16" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="153" y="68" width="5" height="12" fill="#41a6f6" opacity="0.8"/>
+    <rect x="160" y="68" width="5" height="18" fill="#73eff7" opacity="0.8"/>
+    <rect x="167" y="68" width="5" height="10" fill="#3b5dc9" opacity="0.8"/>
+    <rect x="174" y="68" width="5" height="14" fill="#41a6f6" opacity="0.8"/>
+
+    <!-- LEFT CHANNEL WAVEFORM (upper, warm red) -->
+    <polyline points="0,34 8,28 16,36 24,24 32,38 40,30 48,22 56,34 64,40 72,30 80,26 88,36 96,32 104,28 112,38 120,34" fill="none" stroke="#e53b44" stroke-width="1.5"/>
+
+    <!-- LEFT CHANNEL WAVEFORM (lower, warm orange - mirror) -->
+    <polyline points="0,102 8,108 16,100 24,112 32,98 40,106 48,114 56,102 64,96 72,106 80,110 88,100 96,104 104,108 112,98 120,102" fill="none" stroke="#f77622" stroke-width="1.5"/>
+
+    <!-- RIGHT CHANNEL WAVEFORM (upper, cool blue) -->
+    <polyline points="120,34 128,40 136,28 144,36 152,24 160,32 168,38 176,26 184,34 192,30 200,36 208,28 216,34 224,30 232,38 240,34" fill="none" stroke="#3b5dc9" stroke-width="1.5"/>
+
+    <!-- RIGHT CHANNEL WAVEFORM (lower, cool light blue - mirror) -->
+    <polyline points="120,102 128,96 136,108 144,100 152,112 160,104 168,98 176,110 184,102 192,106 200,100 208,108 216,102 224,106 232,98 240,102" fill="none" stroke="#41a6f6" stroke-width="1.5"/>
+
+    <!-- Corner brackets -->
+    <polyline points="2,18 10,18" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="2,18 2,26" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="230,18 238,18" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="238,18 238,26" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="2,118 10,118" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="2,110 2,118" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="230,118 238,118" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+    <polyline points="238,110 238,118" fill="none" stroke="#5d275d" stroke-width="0.8"/>
+
+    <!-- HUD text -->
+    <text x="72" y="8" font-family="monospace" font-size="7" fill="#f4f4f4">WAVEFORM MIRROR</text>
+    <text x="16" y="16" font-family="monospace" font-size="6" fill="#e53b44">L CHANNEL</text>
+    <text x="174" y="16" font-family="monospace" font-size="6" fill="#3b5dc9">R CHANNEL</text>
+
+    <!-- Quadrant labels (subtle) -->
+    <text x="4" y="32" font-family="monospace" font-size="5" fill="#5d275d">upper</text>
+    <text x="4" y="112" font-family="monospace" font-size="5" fill="#5d275d">lower</text>
+  </g>
+
+  <!-- Label below screen -->
+  <text x="160" y="210" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">Waveform Mirror - TIC-80</text>
+</svg>

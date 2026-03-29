@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128">
+  <!-- TI Calculator LCD Frame -->
+  <defs>
+    <filter id="lcd-blur">
+      <feGaussianBlur stdDeviation="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Calculator body / bezel -->
+  <rect x="0" y="0" width="192" height="128" rx="6" ry="6" fill="#2a2a2a"/>
+  <rect x="4" y="4" width="184" height="120" rx="4" ry="4" fill="#3a3a3a"/>
+
+  <!-- LCD screen background (classic green) -->
+  <rect x="8" y="8" width="176" height="112" rx="2" ry="2" fill="#b8c8a0"/>
+
+  <!-- Scanline overlay effect for LCD feel -->
+  <g opacity="0.08">
+    <line x1="8" y1="10" x2="184" y2="10" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="12" x2="184" y2="12" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="14" x2="184" y2="14" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="16" x2="184" y2="16" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="18" x2="184" y2="18" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="20" x2="184" y2="20" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="22" x2="184" y2="22" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="24" x2="184" y2="24" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="26" x2="184" y2="26" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="28" x2="184" y2="28" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="30" x2="184" y2="30" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="32" x2="184" y2="32" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="34" x2="184" y2="34" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="36" x2="184" y2="36" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="38" x2="184" y2="38" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="40" x2="184" y2="40" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="42" x2="184" y2="42" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="44" x2="184" y2="44" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="46" x2="184" y2="46" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="48" x2="184" y2="48" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="50" x2="184" y2="50" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="52" x2="184" y2="52" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="54" x2="184" y2="54" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="56" x2="184" y2="56" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="58" x2="184" y2="58" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="60" x2="184" y2="60" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="62" x2="184" y2="62" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="64" x2="184" y2="64" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="66" x2="184" y2="66" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="68" x2="184" y2="68" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="70" x2="184" y2="70" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="72" x2="184" y2="72" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="74" x2="184" y2="74" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="76" x2="184" y2="76" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="78" x2="184" y2="78" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="80" x2="184" y2="80" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="82" x2="184" y2="82" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="84" x2="184" y2="84" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="86" x2="184" y2="86" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="88" x2="184" y2="88" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="90" x2="184" y2="90" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="92" x2="184" y2="92" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="94" x2="184" y2="94" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="96" x2="184" y2="96" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="98" x2="184" y2="98" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="100" x2="184" y2="100" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="102" x2="184" y2="102" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="104" x2="184" y2="104" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="106" x2="184" y2="106" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="108" x2="184" y2="108" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="110" x2="184" y2="110" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="112" x2="184" y2="112" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="114" x2="184" y2="114" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="116" x2="184" y2="116" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="118" x2="184" y2="118" stroke="#000" stroke-width="0.5"/>
+  </g>
+
+  <!-- ===== MANDELBROT SET RENDERING ===== -->
+  <!-- Main cardioid (the big heart shape) -->
+  <!-- Rendered as filled paths to approximate the Mandelbrot set -->
+  <!-- on the 96x64 LCD. Each "pixel" is ~1.83x1.75 screen units -->
+
+  <!-- The Mandelbrot set, centered with the classic view -->
+  <!-- Main cardioid body -->
+  <path d="M68,64 C68,48 78,36 92,32 C106,28 118,34 124,42 C130,50 132,58 130,64 C132,70 130,78 124,86 C118,94 106,100 92,96 C78,92 68,80 68,64 Z"
+        fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Period-2 bulb (the circular bulb on the left) -->
+  <ellipse cx="52" cy="64" rx="14" ry="14" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Small period-3 bulb (top) -->
+  <ellipse cx="105" cy="38" rx="5" ry="4" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Small period-3 bulb (bottom - mirror) -->
+  <ellipse cx="105" cy="90" rx="5" ry="4" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Antenna/needle extending left from period-2 bulb -->
+  <line x1="38" y1="64" x2="28" y2="64" stroke="#1a2a1a" stroke-width="2" filter="url(#lcd-blur)"/>
+
+  <!-- Small decorative bulbs along the top edge -->
+  <circle cx="112" cy="34" r="2" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+  <circle cx="118" cy="30" r="1.5" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+  <circle cx="98" cy="30" r="2.5" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Small decorative bulbs along the bottom edge (mirrored) -->
+  <circle cx="112" cy="94" r="2" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+  <circle cx="118" cy="98" r="1.5" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+  <circle cx="98" cy="98" r="2.5" fill="#1a2a1a" filter="url(#lcd-blur)"/>
+
+  <!-- Filament details extending from cardioid -->
+  <circle cx="130" cy="50" r="1.5" fill="#1a2a1a"/>
+  <circle cx="134" cy="46" r="1" fill="#1a2a1a"/>
+  <circle cx="130" cy="78" r="1.5" fill="#1a2a1a"/>
+  <circle cx="134" cy="82" r="1" fill="#1a2a1a"/>
+
+  <!-- Period-4 mini bulbs on the cardioid -->
+  <circle cx="85" cy="36" r="2" fill="#1a2a1a"/>
+  <circle cx="85" cy="92" r="2" fill="#1a2a1a"/>
+
+  <!-- Scattered boundary pixels (the "dust" around the set) -->
+  <g fill="#1a2a1a" opacity="0.7">
+    <rect x="24" y="62" width="2" height="2"/>
+    <rect x="22" y="60" width="1.5" height="1.5"/>
+    <rect x="22" y="66" width="1.5" height="1.5"/>
+    <rect x="136" y="44" width="1.5" height="1.5"/>
+    <rect x="138" y="42" width="1" height="1"/>
+    <rect x="136" y="84" width="1.5" height="1.5"/>
+    <rect x="138" y="86" width="1" height="1"/>
+    <rect x="120" y="28" width="1.5" height="1.5"/>
+    <rect x="120" y="100" width="1.5" height="1.5"/>
+    <rect x="80" y="30" width="1.5" height="1.5"/>
+    <rect x="80" y="98" width="1.5" height="1.5"/>
+    <rect x="48" y="44" width="1.5" height="1.5"/>
+    <rect x="48" y="84" width="1.5" height="1.5"/>
+    <rect x="44" y="48" width="1" height="1"/>
+    <rect x="44" y="80" width="1" height="1"/>
+  </g>
+
+  <!-- Title label at bottom -->
+  <text x="96" y="123" text-anchor="middle" font-family="monospace" font-size="6" fill="#708060" letter-spacing="1">FRACTAL EXPLORER</text>
+</svg>

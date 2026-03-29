@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- Outer frame: dark background with border -->
+  <rect width="320" height="220" rx="8" fill="#141414"/>
+  <rect x="4" y="4" width="312" height="212" rx="6" fill="#1a1c2c" stroke="#333" stroke-width="1"/>
+
+  <!-- TIC-80 screen area (240x136 scaled to fit) -->
+  <g transform="translate(40, 22) scale(1,1)">
+    <!-- Background: dark navy (Sweetie-16 color 0) -->
+    <rect width="240" height="136" fill="#1a1c2c"/>
+
+    <!-- HUD: Round and Score -->
+    <text x="4" y="10" font-family="monospace" font-size="7" fill="#f4f4f4">ROUND 3/8</text>
+    <text x="88" y="10" font-family="monospace" font-size="7" fill="#f9a31b">TARGET:200</text>
+    <text x="178" y="10" font-family="monospace" font-size="7" fill="#41a6f6">SCORE:185</text>
+    <line x1="0" y1="14" x2="240" y2="14" stroke="#5d275d" stroke-width="0.5"/>
+
+    <!-- Instruction text -->
+    <text x="40" y="24" font-family="monospace" font-size="6" fill="#a7a7a7">A:select  B:discard/score</text>
+
+    <!-- Card 1: Ace of Hearts -->
+    <rect x="20" y="90" width="24" height="32" rx="2" fill="#f4f4f4" stroke="#5d275d" stroke-width="0.5"/>
+    <text x="22" y="98" font-family="monospace" font-size="6" fill="#e53b44">A</text>
+    <!-- Heart symbol -->
+    <circle cx="29" cy="104" r="2.5" fill="#e53b44"/>
+    <circle cx="35" cy="104" r="2.5" fill="#e53b44"/>
+    <polygon points="26,106 38,106 32,112" fill="#e53b44"/>
+
+    <!-- Card 2: King of Diamonds (selected - yellow border) -->
+    <rect x="58" y="83" width="28" height="36" rx="2" fill="none" stroke="#f9a31b" stroke-width="1.5"/>
+    <rect x="60" y="85" width="24" height="32" rx="2" fill="#f4f4f4" stroke="#5d275d" stroke-width="0.5"/>
+    <text x="62" y="93" font-family="monospace" font-size="6" fill="#e53b44">K</text>
+    <!-- Diamond symbol -->
+    <polygon points="72,98 76,103 72,108 68,103" fill="#e53b44"/>
+
+    <!-- Card 3: 7 of Spades -->
+    <rect x="100" y="90" width="24" height="32" rx="2" fill="#f4f4f4" stroke="#5d275d" stroke-width="0.5"/>
+    <text x="102" y="98" font-family="monospace" font-size="6" fill="#1a1c2c">7</text>
+    <!-- Spade symbol -->
+    <polygon points="112,98 106,105 118,105" fill="#1a1c2c"/>
+    <circle cx="109" cy="106" r="2.5" fill="#1a1c2c"/>
+    <circle cx="115" cy="106" r="2.5" fill="#1a1c2c"/>
+    <rect x="111" y="108" width="2" height="3" fill="#1a1c2c"/>
+
+    <!-- Card 4: King of Clubs (selected) -->
+    <rect x="138" y="83" width="28" height="36" rx="2" fill="none" stroke="#f9a31b" stroke-width="1.5"/>
+    <rect x="140" y="85" width="24" height="32" rx="2" fill="#f4f4f4" stroke="#5d275d" stroke-width="0.5"/>
+    <text x="142" y="93" font-family="monospace" font-size="6" fill="#1a1c2c">K</text>
+    <!-- Club symbol -->
+    <circle cx="152" cy="100" r="2.5" fill="#1a1c2c"/>
+    <circle cx="149" cy="104" r="2.5" fill="#1a1c2c"/>
+    <circle cx="155" cy="104" r="2.5" fill="#1a1c2c"/>
+    <rect x="151" y="106" width="2" height="3" fill="#1a1c2c"/>
+
+    <!-- Card 5: Ace of Hearts -->
+    <rect x="180" y="90" width="24" height="32" rx="2" fill="#f4f4f4" stroke="#5d275d" stroke-width="0.5"/>
+    <text x="182" y="98" font-family="monospace" font-size="6" fill="#e53b44">A</text>
+    <!-- Heart symbol -->
+    <circle cx="189" cy="104" r="2.5" fill="#e53b44"/>
+    <circle cx="195" cy="104" r="2.5" fill="#e53b44"/>
+    <polygon points="186,106 198,106 192,112" fill="#e53b44"/>
+
+    <!-- Cursor triangle above card 3 -->
+    <polygon points="109,84 112,88 106,88" fill="#41a6f6"/>
+
+    <!-- Symmetry indicator: positions 1&5 match (Ace of Hearts) -->
+    <text x="62" y="40" font-family="monospace" font-size="8" fill="#f9a31b" font-weight="bold">MIRROR x2</text>
+    <text x="54" y="52" font-family="monospace" font-size="6" fill="#a7a7a7">Cards 1 &amp; 5 match: Ace</text>
+
+    <!-- Bottom info -->
+    <text x="4" y="132" font-family="monospace" font-size="6" fill="#5d275d">Discards: 2/3</text>
+  </g>
+
+  <!-- Label below screen -->
+  <text x="160" y="210" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">Symmetra Cards - TIC-80</text>
+</svg>

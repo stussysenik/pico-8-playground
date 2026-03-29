@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="400" height="440">
+  <!-- PICO-8 Plasma Vortex Screenshot -->
+  <!-- Outer frame: dark monitor bezel -->
+  <rect x="0" y="0" width="200" height="220" rx="12" ry="12" fill="#0d0d1a"/>
+  <rect x="2" y="2" width="196" height="216" rx="10" ry="10" fill="#1a1a2e" stroke="#333" stroke-width="1"/>
+
+  <!-- Screen label -->
+  <text x="100" y="18" text-anchor="middle" font-family="monospace" font-size="8" fill="#5f574f">PICO-8</text>
+
+  <!-- Inner screen area: 128x128 scaled to 160x160, offset (20,28) -->
+  <defs>
+    <!-- Radial gradient for plasma background -->
+    <radialGradient id="plasma-bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#7e2553"/>
+      <stop offset="30%" stop-color="#ff004d"/>
+      <stop offset="50%" stop-color="#ffa300"/>
+      <stop offset="70%" stop-color="#ffec27"/>
+      <stop offset="85%" stop-color="#00e436"/>
+      <stop offset="100%" stop-color="#29adff"/>
+    </radialGradient>
+
+    <!-- Secondary plasma layer -->
+    <linearGradient id="plasma-wave1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff004d" stop-opacity="0.4"/>
+      <stop offset="25%" stop-color="#ffa300" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#29adff" stop-opacity="0.4"/>
+      <stop offset="75%" stop-color="#00e436" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff77a8" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="plasma-wave2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffec27" stop-opacity="0.3"/>
+      <stop offset="33%" stop-color="#7e2553" stop-opacity="0.4"/>
+      <stop offset="66%" stop-color="#29adff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff004d" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Half-res pixel grid pattern to simulate 2x2 blocks -->
+    <pattern id="pixel-grid" patternUnits="userSpaceOnUse" width="5" height="5">
+      <rect width="5" height="5" fill="none" stroke="#000" stroke-width="0.15" opacity="0.15"/>
+    </pattern>
+
+    <!-- Scanline effect -->
+    <pattern id="scanlines-plasma" patternUnits="userSpaceOnUse" width="200" height="4">
+      <rect width="200" height="1" fill="black" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- Plasma base layer -->
+  <rect x="20" y="28" width="160" height="160" fill="url(#plasma-bg)"/>
+
+  <!-- Plasma wave overlays (simulating interference) -->
+  <rect x="20" y="28" width="160" height="160" fill="url(#plasma-wave1)"/>
+  <rect x="20" y="28" width="160" height="160" fill="url(#plasma-wave2)"/>
+
+  <!-- Simulated 2x2 pixel blocks (half-res effect) -->
+  <!-- Scattered colored blocks to show the pixelated plasma feel -->
+  <!-- Top-left region: warm colors -->
+  <rect x="24" y="32" width="5" height="5" fill="#ff004d" opacity="0.7"/>
+  <rect x="29" y="32" width="5" height="5" fill="#ffa300" opacity="0.6"/>
+  <rect x="34" y="32" width="5" height="5" fill="#ff004d" opacity="0.5"/>
+  <rect x="24" y="37" width="5" height="5" fill="#ffa300" opacity="0.6"/>
+  <rect x="29" y="37" width="5" height="5" fill="#ffec27" opacity="0.5"/>
+
+  <!-- Top-right region: cool colors -->
+  <rect x="155" y="32" width="5" height="5" fill="#29adff" opacity="0.6"/>
+  <rect x="160" y="32" width="5" height="5" fill="#008751" opacity="0.5"/>
+  <rect x="165" y="32" width="5" height="5" fill="#29adff" opacity="0.7"/>
+  <rect x="155" y="37" width="5" height="5" fill="#00e436" opacity="0.5"/>
+
+  <!-- Bottom-left region -->
+  <rect x="24" y="170" width="5" height="5" fill="#00e436" opacity="0.6"/>
+  <rect x="29" y="170" width="5" height="5" fill="#29adff" opacity="0.5"/>
+  <rect x="24" y="175" width="5" height="5" fill="#29adff" opacity="0.7"/>
+
+  <!-- Bottom-right region -->
+  <rect x="160" y="170" width="5" height="5" fill="#ff77a8" opacity="0.6"/>
+  <rect x="165" y="170" width="5" height="5" fill="#ff004d" opacity="0.5"/>
+
+  <!-- Pixel grid overlay -->
+  <rect x="20" y="28" width="160" height="160" fill="url(#pixel-grid)"/>
+
+  <!-- Tunnel: concentric circles from center -->
+  <circle cx="100" cy="108" r="12" fill="none" stroke="#ff77a8" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="100" cy="108" r="24" fill="none" stroke="#29adff" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="100" cy="108" r="36" fill="none" stroke="#00e436" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="100" cy="108" r="48" fill="none" stroke="#ffec27" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="100" cy="108" r="60" fill="none" stroke="#ffa300" stroke-width="1.5" opacity="0.35"/>
+  <circle cx="100" cy="108" r="72" fill="none" stroke="#ff004d" stroke-width="1.5" opacity="0.3"/>
+
+  <!-- Radial symmetry lines (8 lines from center, subtle) -->
+  <!-- 0 degrees (right) -->
+  <line x1="100" y1="108" x2="172" y2="108" stroke="#1d2b53" stroke-width="1" opacity="0.5"/>
+  <!-- 45 degrees -->
+  <line x1="100" y1="108" x2="151" y2="57" stroke="#7e2553" stroke-width="1" opacity="0.4"/>
+  <!-- 90 degrees (up) -->
+  <line x1="100" y1="108" x2="100" y2="36" stroke="#1d2b53" stroke-width="1" opacity="0.5"/>
+  <!-- 135 degrees -->
+  <line x1="100" y1="108" x2="49" y2="57" stroke="#7e2553" stroke-width="1" opacity="0.4"/>
+  <!-- 180 degrees (left) -->
+  <line x1="100" y1="108" x2="28" y2="108" stroke="#1d2b53" stroke-width="1" opacity="0.5"/>
+  <!-- 225 degrees -->
+  <line x1="100" y1="108" x2="49" y2="159" stroke="#7e2553" stroke-width="1" opacity="0.4"/>
+  <!-- 270 degrees (down) -->
+  <line x1="100" y1="108" x2="100" y2="180" stroke="#1d2b53" stroke-width="1" opacity="0.5"/>
+  <!-- 315 degrees -->
+  <line x1="100" y1="108" x2="151" y2="159" stroke="#7e2553" stroke-width="1" opacity="0.4"/>
+
+  <!-- Center bright dot -->
+  <circle cx="100" cy="108" r="3" fill="#ffa300"/>
+  <circle cx="100" cy="108" r="1.5" fill="#fff1e8"/>
+
+  <!-- Title overlay at top -->
+  <rect x="52" y="28" width="96" height="12" fill="#000000" opacity="0.8" rx="2"/>
+  <text x="100" y="38" text-anchor="middle" font-family="monospace" font-size="7" fill="#fff1e8">plasma vortex</text>
+
+  <!-- Scanline overlay -->
+  <rect x="20" y="28" width="160" height="160" fill="url(#scanlines-plasma)"/>
+
+  <!-- Bottom label -->
+  <text x="100" y="206" text-anchor="middle" font-family="monospace" font-size="7" fill="#5f574f">Plasma Vortex - Demoscene Demo</text>
+</svg>

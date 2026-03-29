@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128">
+  <!-- TI Calculator LCD Frame -->
+  <defs>
+    <filter id="lcd-blur">
+      <feGaussianBlur stdDeviation="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Calculator body / bezel -->
+  <rect x="0" y="0" width="192" height="128" rx="6" ry="6" fill="#2a2a2a"/>
+  <rect x="4" y="4" width="184" height="120" rx="4" ry="4" fill="#3a3a3a"/>
+
+  <!-- LCD screen background (classic green) -->
+  <rect x="8" y="8" width="176" height="112" rx="2" ry="2" fill="#b8c8a0"/>
+
+  <!-- Scanline overlay for LCD feel -->
+  <g opacity="0.06">
+    <line x1="8" y1="10" x2="184" y2="10" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="12" x2="184" y2="12" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="14" x2="184" y2="14" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="16" x2="184" y2="16" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="18" x2="184" y2="18" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="20" x2="184" y2="20" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="22" x2="184" y2="22" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="24" x2="184" y2="24" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="26" x2="184" y2="26" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="28" x2="184" y2="28" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="30" x2="184" y2="30" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="32" x2="184" y2="32" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="34" x2="184" y2="34" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="36" x2="184" y2="36" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="38" x2="184" y2="38" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="40" x2="184" y2="40" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="42" x2="184" y2="42" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="44" x2="184" y2="44" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="46" x2="184" y2="46" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="48" x2="184" y2="48" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="50" x2="184" y2="50" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="52" x2="184" y2="52" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="54" x2="184" y2="54" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="56" x2="184" y2="56" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="58" x2="184" y2="58" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="60" x2="184" y2="60" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="62" x2="184" y2="62" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="64" x2="184" y2="64" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="66" x2="184" y2="66" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="68" x2="184" y2="68" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="70" x2="184" y2="70" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="72" x2="184" y2="72" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="74" x2="184" y2="74" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="76" x2="184" y2="76" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="78" x2="184" y2="78" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="80" x2="184" y2="80" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="82" x2="184" y2="82" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="84" x2="184" y2="84" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="86" x2="184" y2="86" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="88" x2="184" y2="88" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="90" x2="184" y2="90" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="92" x2="184" y2="92" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="94" x2="184" y2="94" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="96" x2="184" y2="96" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="98" x2="184" y2="98" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="100" x2="184" y2="100" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="102" x2="184" y2="102" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="104" x2="184" y2="104" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="106" x2="184" y2="106" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="108" x2="184" y2="108" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="110" x2="184" y2="110" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="112" x2="184" y2="112" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="114" x2="184" y2="114" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="116" x2="184" y2="116" stroke="#000" stroke-width="0.5"/>
+    <line x1="8" y1="118" x2="184" y2="118" stroke="#000" stroke-width="0.5"/>
+  </g>
+
+  <!-- ===== MIRROR SERPENT GAME SCREEN ===== -->
+
+  <!-- Center divider line (mirror axis) -->
+  <line x1="96" y1="8" x2="96" y2="120" stroke="#1a2a1a" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <!-- Grid lines (subtle) for 12x8 grid, each cell ~14.67x14 pixels on screen -->
+  <!-- Left half grid -->
+  <g stroke="#8a9a7a" stroke-width="0.3" opacity="0.4">
+    <!-- Vertical grid lines (left half) -->
+    <line x1="22.7" y1="8" x2="22.7" y2="120"/>
+    <line x1="37.3" y1="8" x2="37.3" y2="120"/>
+    <line x1="52" y1="8" x2="52" y2="120"/>
+    <line x1="66.7" y1="8" x2="66.7" y2="120"/>
+    <line x1="81.3" y1="8" x2="81.3" y2="120"/>
+    <!-- Vertical grid lines (right half - mirror) -->
+    <line x1="110.7" y1="8" x2="110.7" y2="120"/>
+    <line x1="125.3" y1="8" x2="125.3" y2="120"/>
+    <line x1="140" y1="8" x2="140" y2="120"/>
+    <line x1="154.7" y1="8" x2="154.7" y2="120"/>
+    <line x1="169.3" y1="8" x2="169.3" y2="120"/>
+    <!-- Horizontal grid lines -->
+    <line x1="8" y1="22" x2="184" y2="22"/>
+    <line x1="8" y1="36" x2="184" y2="36"/>
+    <line x1="8" y1="50" x2="184" y2="50"/>
+    <line x1="8" y1="64" x2="184" y2="64"/>
+    <line x1="8" y1="78" x2="184" y2="78"/>
+    <line x1="8" y1="92" x2="184" y2="92"/>
+    <line x1="8" y1="106" x2="184" y2="106"/>
+  </g>
+
+  <!-- ===== LEFT SNAKE (player controlled) ===== -->
+  <!-- Snake body segments as filled rectangles -->
+  <!-- Head at grid (3, 3), body going left -->
+
+  <!-- Snake segment: grid(1, 3) = tail -->
+  <rect x="22.7" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.6"/>
+
+  <!-- Snake segment: grid(2, 3) = body -->
+  <rect x="37.3" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.75"/>
+
+  <!-- Snake segment: grid(3, 3) = body -->
+  <rect x="52" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.85"/>
+
+  <!-- Snake segment: grid(3, 2) = body (turned up) -->
+  <rect x="52" y="36" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.9"/>
+
+  <!-- Snake segment: grid(3, 1) = head (going up) -->
+  <rect x="52" y="22" width="13.6" height="13" rx="1" fill="#1a2a1a"/>
+  <!-- Head eye -->
+  <rect x="60" y="25" width="3" height="3" rx="1" fill="#b8c8a0"/>
+
+  <!-- ===== RIGHT SNAKE (mirror twin) ===== -->
+  <!-- Mirror of left snake: grid X mirrors as (11-X) -->
+  <!-- Left snake X positions: 1,2,3,3,3 -> Mirror: 10,9,8,8,8 -->
+
+  <!-- Mirror tail: grid(10, 3) -->
+  <rect x="154.7" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.6"/>
+
+  <!-- Mirror body: grid(9, 3) -->
+  <rect x="140" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.75"/>
+
+  <!-- Mirror body: grid(8, 3) -->
+  <rect x="125.3" y="50" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.85"/>
+
+  <!-- Mirror body: grid(8, 2) -->
+  <rect x="125.3" y="36" width="13.6" height="13" rx="1" fill="#1a2a1a" opacity="0.9"/>
+
+  <!-- Mirror head: grid(8, 1) -->
+  <rect x="125.3" y="22" width="13.6" height="13" rx="1" fill="#1a2a1a"/>
+  <!-- Mirror head eye (mirrored position) -->
+  <rect x="130" y="25" width="3" height="3" rx="1" fill="#b8c8a0"/>
+
+  <!-- ===== FOOD (symmetric) ===== -->
+  <!-- Left food at grid(4, 5) -->
+  <rect x="68" y="80" width="10" height="10" rx="2" fill="#1a2a1a"/>
+  <rect x="70" y="82" width="6" height="6" rx="1" fill="#b8c8a0"/>
+
+  <!-- Mirror food at grid(7, 5) -->
+  <rect x="112" y="80" width="10" height="10" rx="2" fill="#1a2a1a"/>
+  <rect x="114" y="82" width="6" height="6" rx="1" fill="#b8c8a0"/>
+
+  <!-- Score display at top -->
+  <text x="16" y="16" font-family="monospace" font-size="5" fill="#1a2a1a">SCORE: 3</text>
+
+  <!-- "L" and "R" labels for each half -->
+  <text x="45" y="116" text-anchor="middle" font-family="monospace" font-size="5" fill="#5a6a4a">YOU</text>
+  <text x="145" y="116" text-anchor="middle" font-family="monospace" font-size="5" fill="#5a6a4a">MIRROR</text>
+
+  <!-- Title label at bottom -->
+  <text x="96" y="123" text-anchor="middle" font-family="monospace" font-size="6" fill="#708060" letter-spacing="1">MIRROR SERPENT</text>
+</svg>
