@@ -9,6 +9,9 @@
 
 # Epochs — Interactive Computing History Museum
 
+![Demo](demo.gif)
+
+
 **9 playable retro apps. 4 computing eras. 1 unifying thread: symmetric art.**
 
 > From monochrome fractals on a TI-84 to GPU-rendered geometry in your browser — a journey through 50 years of creative computing, told through code you can run, read, and learn from.
